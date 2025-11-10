@@ -1,0 +1,81 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.bun-top {
+  height: 70px;
+  width: 60%;
+  background: #d8a649;         /* slightly lighter bun */
+  border-radius: 100px 100px 20px 20px;
+  border-top: dotted 5px rgb(255, 255, 255);
+  border-bottom: solid 10px rgba(0,0,0,.12);
+}
+
+.cheese {
+  height: 18px;                /* changed height */
+  width: 70%;                  /* changed width */
+  background: #ffd54a;
+  border-bottom: solid 2px rgba(0,0,0,.12);
+}
+
+.tomato {
+  height: 22px;                /* changed height */
+  width: 55%;                  /* changed width */
+  background-color: #e03b34;   /* brighter red */
+  border-bottom: solid 2px rgba(0,0,0,.12);
+}
+
+.meatball {
+  height: 60px;
+  width: 80px;                 /* slightly wider */
+  background: #6d3410;
+  border-radius: 50px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.patty {
+  height: 40px;                /* thicker patty */
+  width: 65%;
+  background: #8b4513;
+  border-radius: 15px;
+  border-bottom: solid 2px rgba(0,0,0,.12);
+}
+
+.pickle {
+  height: 30px;
+  width: 50%;
+  background: #46d18a;
+  border-radius: 0 0 100px 100px;
+  border-bottom: solid 10px #2a8f5b;
+}
+
+.onion {
+  width: 45%;                  /* slightly wider */
+  height: 18px;                /* added height */
+  background-color: #e5aaf6;
+  border-top: dotted 20px rgba(255,255,255,.3);
+}
+
+/* new ingredient for second burger */
+.lettuce {
+  height: 20px;
+  width: 65%;
+  background: #59f062;
+  border-radius: 40px;
+  border-bottom: solid 3px rgba(0,0,0,.1);
+}
+
+.bun-bottom {
+  height: 35px;
+  width: 60%;
+  background: #d4a050;
+  border-radius: 20px 20px 40px 40px;
+  border-top: solid 8px rgba(0,0,0,.12);
+}
+
+.plate {
+  height: 28px;                /* slightly taller */
+  width: 80%;
+  background: #b3b3b3;
+  border-radius: 20px 20px 200px 200px;
+}
